@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [PCB_Main.PcbDoc]
+   Generated File[PCB_Main.TXT]
+   Generated File[PCB_Main.LDP]
+   Generated File[PCB_Main.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 18:37:13 On 15-08-2026
